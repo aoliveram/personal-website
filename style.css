@@ -227,6 +227,20 @@ em { color: var(--muted); font-style: italic; }
   line-height: 1.5;
 }
 
+/* ===================== Talks page ===================== */
+.talks-note { margin: 0 0 1.8rem; }
+
+.talk-links {
+  display: block;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.talk-links .sep {
+  color: var(--muted);
+  margin: 0 0.45rem;
+}
+
 /* notice for materials that are not online yet */
 .soon {
   display: inline-block;
